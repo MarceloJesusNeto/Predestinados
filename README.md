@@ -57,17 +57,16 @@ cinemach/
 ├── src/main/resources/
 │   ├── static/              # CSS, JavaScript e imagens
 │   └── application.properties
-└── pom.xml                  # [ou build.gradle: confirmar]
+└── pom.xml                  
 ```
 
 ## Como rodar
 
 ### Pré-requisitos
 
-- Java [versão] ou superior
-- [Maven ou Gradle]
-- MySQL [versão]
-- Chave de acesso da API do IMDb [confirmar como obter]
+- Java 17 ou superior
+- MySQL
+- Chave de acesso da API do IMDb
 
 ### Passo a passo
 
